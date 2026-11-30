@@ -4,19 +4,19 @@ I'm Somraj "Jarmos" Saha, Ia m a Senior Software Engineer currently working as t
 
 #### 👷 Check out what I'm currently working on
 
-- [jarmos-san/dotfiles](https://github.com/jarmos-san/dotfiles) - 👷🏗️ Collection of dotfiles for a Linux-based development environment! (2 days ago)
-- [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) - The source code of my personal website (and digital garden) (2 days ago)
-- [weburz/tech.weburz.com](https://github.com/weburz/tech.weburz.com) - The Weburz engineering site — long-form notes and open-source project docs. (4 days ago)
+- [jarmos-san/dotfiles](https://github.com/jarmos-san/dotfiles) - 👷🏗️ Collection of dotfiles for a Linux-based development environment! (today)
+- [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) - The source code of my personal website (and digital garden) (today)
+- [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) - A generalised AGENTS.md file to be used by coding agents (e.g. OpenCode, Claude Code, Codex, etc) for general software development practices augmented by LLM agents. (today)
+- [weburz/tech.weburz.com](https://github.com/weburz/tech.weburz.com) - The Weburz engineering site — long-form notes and open-source project docs. (5 days ago)
 - [jarmos-san/rivu](https://github.com/jarmos-san/rivu) - A modern and type-safe RSS feed generator for Node.js (3 weeks ago)
-- [jarmos-san/wedding.jarmos.dev](https://github.com/jarmos-san/wedding.jarmos.dev) -  (1 month ago)
 
 #### 🌱 My latest projects
 
+- [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) - A generalised AGENTS.md file to be used by coding agents (e.g. OpenCode, Claude Code, Codex, etc) for general software development practices augmented by LLM agents.
 - [jarmos-san/wedding.jarmos.dev](https://github.com/jarmos-san/wedding.jarmos.dev) - 
 - [jarmos-san/resume-template](https://github.com/jarmos-san/resume-template) - A resume template built with Typst and meant for technical roles.
 - [jarmos-san/rivu](https://github.com/jarmos-san/rivu) - A modern and type-safe RSS feed generator for Node.js
 - [jarmos-san/resets.css](https://github.com/jarmos-san/resets.css) - An unopinionated and minimal CSS resets script for maximum cross-browser compatability!
-- [jarmos-san/resume](https://github.com/jarmos-san/resume) - My resume built with Typst!
 
 #### 📜 My recent blog posts
 
@@ -29,7 +29,7 @@ I'm Somraj "Jarmos" Saha, Ia m a Senior Software Engineer currently working as t
 #### 🔭 Latest releases I've contributed to
 
 - [jarmos-san/rivu](https://github.com/jarmos-san/rivu) ([v1.3.1](https://github.com/jarmos-san/rivu/releases/tag/v1.3.1), 3 weeks ago) - A modern and type-safe RSS feed generator for Node.js
-- [jarmos-san/resume](https://github.com/jarmos-san/resume) ([v2026.10.01](https://github.com/jarmos-san/resume/releases/tag/v2026.10.01), 1 month ago) - My resume built with Typst!
+- [jarmos-san/resume](https://github.com/jarmos-san/resume) ([v2026.10.01](https://github.com/jarmos-san/resume/releases/tag/v2026.10.01), 2 months ago) - My resume built with Typst!
 - [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) ([v2.1.0](https://github.com/jarmos-san/jarmos.dev/releases/tag/v2.1.0), 5 months ago) - The source code of my personal website (and digital garden)
 - [jarmos-san/resume-template](https://github.com/jarmos-san/resume-template) ([v1.0.0](https://github.com/jarmos-san/resume-template/releases/tag/v1.0.0), 7 months ago) - A resume template built with Typst and meant for technical roles.
 
