@@ -5,9 +5,9 @@ I'm Somraj "Jarmos" Saha, Ia m a Senior Software Engineer currently working as t
 #### 👷 Check out what I'm currently working on
 
 - [jarmos-san/dotfiles](https://github.com/jarmos-san/dotfiles) - 👷🏗️ Collection of dotfiles for a Linux-based development environment! (today)
-- [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) - The source code of my personal website (and digital garden) (today)
-- [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) - A generalised AGENTS.md file to be used by coding agents (e.g. OpenCode, Claude Code, Codex, etc) for general software development practices augmented by LLM agents. (today)
-- [weburz/tech.weburz.com](https://github.com/weburz/tech.weburz.com) - The Weburz engineering site — long-form notes and open-source project docs. (5 days ago)
+- [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) - The source code of my personal website (and digital garden) (1 day ago)
+- [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) - A generalised AGENTS.md file to be used by coding agents (e.g. OpenCode, Claude Code, Codex, etc) for general software development practices augmented by LLM agents. (1 day ago)
+- [weburz/tech.weburz.com](https://github.com/weburz/tech.weburz.com) - The Weburz engineering site — long-form notes and open-source project docs. (6 days ago)
 - [jarmos-san/rivu](https://github.com/jarmos-san/rivu) - A modern and type-safe RSS feed generator for Node.js (3 weeks ago)
 
 #### 🌱 My latest projects
@@ -22,7 +22,7 @@ I'm Somraj "Jarmos" Saha, Ia m a Senior Software Engineer currently working as t
 
 - [How Non-Technical Founders Build Great Tech Products (Without Writing Code)](https://jarmos.dev/blogs/how-non-technical-founders-build-great-products) (1 month ago)
 - [How Go Interfaces Work Under the Hood](https://jarmos.dev/blogs/how-go-interfaces-work-under-the-hood) (1 month ago)
-- [Mastering Go&#39;s context Package: A Complete Guide](https://jarmos.dev/blogs/go-context-package-guide) (1 month ago)
+- [Mastering Go&#39;s context Package: A Complete Guide](https://jarmos.dev/blogs/go-context-package-guide) (2 months ago)
 - [A Deep Dive Into Go&#39;s Compile-Time Interface Assertions](https://jarmos.dev/blogs/a-deep-dive-into-go-compile-time-interface-assertions) (5 months ago)
 - [Web Authentication Methods Explained: Pros, Cons, and Best Practices (2026 Guide)](https://jarmos.dev/blogs/a-comprehensive-guide-authentication-in-web-applications) (7 months ago)
 
