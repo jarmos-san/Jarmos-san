@@ -4,11 +4,11 @@ I'm Somraj "Jarmos" Saha, Ia m a Senior Software Engineer currently working as t
 
 #### 👷 Check out what I'm currently working on
 
-- [jarmos-san/dotfiles](https://github.com/jarmos-san/dotfiles) - 👷🏗️ Collection of dotfiles for a Linux-based development environment! (3 days ago)
-- [jarmos-san/rivu](https://github.com/jarmos-san/rivu) - A modern and type-safe RSS feed generator for Node.js (3 days ago)
-- [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) - The source code of my personal website (and digital garden) (3 days ago)
-- [developersIndia/wiki](https://github.com/developersIndia/wiki) - ✍🏽 The community wiki for r/developersIndia (4 days ago)
-- [jarmos-san/blogposts](https://github.com/jarmos-san/blogposts) - A private repository containing individual blog posts I share on my personal website (5 days ago)
+- [jarmos-san/dotfiles](https://github.com/jarmos-san/dotfiles) - 👷🏗️ Collection of dotfiles for a Linux-based development environment! (4 days ago)
+- [jarmos-san/rivu](https://github.com/jarmos-san/rivu) - A modern and type-safe RSS feed generator for Node.js (4 days ago)
+- [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) - The source code of my personal website (and digital garden) (4 days ago)
+- [developersIndia/wiki](https://github.com/developersIndia/wiki) - ✍🏽 The community wiki for r/developersIndia (5 days ago)
+- [jarmos-san/blogposts](https://github.com/jarmos-san/blogposts) - A private repository containing individual blog posts I share on my personal website (6 days ago)
 
 #### 🌱 My latest projects
 
@@ -20,11 +20,11 @@ I'm Somraj "Jarmos" Saha, Ia m a Senior Software Engineer currently working as t
 
 #### 📜 My recent blog posts
 
-- [Interfaces in Golang: Best Practices, Common Mistakes, and Examples](https://jarmos.dev/blogs/go-interfaces) (5 days ago)
+- [Interfaces in Golang: Best Practices, Common Mistakes, and Examples](https://jarmos.dev/blogs/go-interfaces) (6 days ago)
 - [Unifying Data Fetching and State: When to Use Composables for API Calls and Pinia for Global Caching](https://jarmos.dev/blogs/nuxt-unified-data-fetching-and-state) (1 month ago)
 - [How Non-Technical Founders Build Great Tech Products (Without Writing Code)](https://jarmos.dev/blogs/how-non-technical-founders-build-great-products) (2 months ago)
 - [Mastering Go&#39;s context Package: A Complete Guide](https://jarmos.dev/blogs/go-context-package-guide) (2 months ago)
-- [A Deep Dive Into Go&#39;s Compile-Time Interface Assertions](https://jarmos.dev/blogs/a-deep-dive-into-go-compile-time-interface-assertions) (5 months ago)
+- [A Deep Dive Into Go&#39;s Compile-Time Interface Assertions](https://jarmos.dev/blogs/a-deep-dive-into-go-compile-time-interface-assertions) (6 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
