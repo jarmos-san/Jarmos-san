@@ -4,7 +4,7 @@ I'm Somraj "Jarmos" Saha, Ia m a Senior Software Engineer currently working as t
 
 #### 👷 Check out what I'm currently working on
 
-- [jarmos-san/dotfiles](https://github.com/jarmos-san/dotfiles) - 👷🏗️ Collection of dotfiles for a Linux-based development environment! (today)
+- [jarmos-san/dotfiles](https://github.com/jarmos-san/dotfiles) - 👷🏗️ Collection of dotfiles for a Linux-based development environment! (1 day ago)
 - [jarmos-san/rivu](https://github.com/jarmos-san/rivu) - A modern and type-safe RSS feed generator for Node.js (1 week ago)
 - [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) - The source code of my personal website (and digital garden) (1 week ago)
 - [developersIndia/wiki](https://github.com/developersIndia/wiki) - ✍🏽 The community wiki for r/developersIndia (1 week ago)
@@ -31,6 +31,6 @@ I'm Somraj "Jarmos" Saha, Ia m a Senior Software Engineer currently working as t
 - [jarmos-san/rivu](https://github.com/jarmos-san/rivu) ([v1.3.1](https://github.com/jarmos-san/rivu/releases/tag/v1.3.1), 1 month ago) - A modern and type-safe RSS feed generator for Node.js
 - [jarmos-san/resume](https://github.com/jarmos-san/resume) ([v2026.10.01](https://github.com/jarmos-san/resume/releases/tag/v2026.10.01), 2 months ago) - My resume built with Typst!
 - [jarmos-san/jarmos.dev](https://github.com/jarmos-san/jarmos.dev) ([v2.1.0](https://github.com/jarmos-san/jarmos.dev/releases/tag/v2.1.0), 5 months ago) - The source code of my personal website (and digital garden)
-- [jarmos-san/resume-template](https://github.com/jarmos-san/resume-template) ([v1.0.0](https://github.com/jarmos-san/resume-template/releases/tag/v1.0.0), 7 months ago) - A resume template built with Typst and meant for technical roles.
+- [jarmos-san/resume-template](https://github.com/jarmos-san/resume-template) ([v1.0.0](https://github.com/jarmos-san/resume-template/releases/tag/v1.0.0), 8 months ago) - A resume template built with Typst and meant for technical roles.
 
 This self-generating profile page was created with [readme-scribe](https://github.com/muesli/readme-scribe), a FOSS by the amazing [Christian Muehlhaeuser](https://github.com/muesli)!
